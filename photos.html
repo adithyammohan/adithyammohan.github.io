@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photography · Adithya Mohan</title>
+  <meta name="description" content="Photos by Adithya Mohan.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <nav class="top">
+    <a href="index.html#bio">Bio</a>
+    <a href="index.html#research">Research</a>
+    <a href="cv.pdf">CV</a>
+    <a href="photos.html" aria-current="page">Other</a>
+  </nav>
+
+  <!-- Same sidebar as the main page -->
+  <aside class="card">
+    <img class="photo" src="photo.jpg" alt="Adithya Mohan" width="600" height="800">
+    <div class="id">
+      <h1>Adithya Mohan</h1>
+      <p class="pos"><span class="role">Pre-doctoral Research Fellow</span> <span class="org">Stanford Institute for Economic Policy Research</span></p>
+      <p class="contact">
+        <a class="email" href="mailto:adimm02@stanford.edu">adimm02@stanford.edu</a>
+        <a class="cv" href="cv.pdf">CV</a>
+      </p>
+    </div>
+  </aside>
+
+  <main class="text">
+    <section class="group">
+      <h2>Photography</h2>
+
+      <!-- ============ Album buttons ============
+           One button per album. aria-controls must match the album's id below.
+           Each album also has its own link: photos.html#wildlife, #places, #people -->
+      <div class="tabs" role="tablist" aria-label="Photo albums">
+        <button type="button" role="tab" aria-controls="album-wildlife">Wildlife</button>
+        <button type="button" role="tab" aria-controls="album-places">Places</button>
+        <button type="button" role="tab" aria-controls="album-people">People</button>
+      </div>
+
+      <!-- HOW AN ALBUM WORKS
+           Each <div class="row"> is one row. Photos in a row are sized to the same height
+           and together fill the width. Put one photo in a row for a full-width shot.
+           --ar is the photo's width divided by its height (e.g. 1400 x 933 = 1.5).
+           Optional caption: add <figcaption>Osprey, Scotland</figcaption> after the </a>.
+           An album with no photos shows its "coming soon" line instead. -->
+
+      <!-- ============ Wildlife ============ -->
+      <div class="album" id="album-wildlife" role="tabpanel" aria-label="Wildlife">
+        <div class="gallery">
+          <div class="row">
+            <figure style="--ar:1.5"><a href="photos/05.jpg"><img src="photos/05.jpg" alt="Osprey lifting off the water with a fish in its talons" width="1400" height="933"></a></figure>
+          </div>
+          <div class="row">
+            <figure style="--ar:1"><a href="photos/01.jpg"><img src="photos/01.jpg" alt="Hummingbird with a magenta head perched on a stem" width="1400" height="1400" loading="lazy"></a></figure>
+            <figure style="--ar:1.4"><a href="photos/06.jpg"><img src="photos/06.jpg" alt="Kingfisher perched on a mossy log against a dark background" width="1400" height="1000" loading="lazy"></a></figure>
+          </div>
+          <div class="row">
+            <figure style="--ar:1.5"><a href="photos/02.jpg"><img src="photos/02.jpg" alt="White kite with wings raised, landing on a bare branch against blue sky" width="1400" height="933" loading="lazy"></a></figure>
+            <figure style="--ar:1.494"><a href="photos/04.jpg"><img src="photos/04.jpg" alt="Black and white seabird calling from a grassy cliff edge" width="1400" height="937" loading="lazy"></a></figure>
+          </div>
+          <div class="row">
+            <figure style="--ar:1.777"><a href="photos/03.jpg"><img src="photos/03.jpg" alt="Otter swimming in green water with its reflection below" width="1400" height="788" loading="lazy"></a></figure>
+            <figure style="--ar:1.25"><a href="photos/07.jpg"><img src="photos/07.jpg" alt="Two herons fighting in mid-air over a wetland" width="1400" height="1120" loading="lazy"></a></figure>
+          </div>
+          <div class="row">
+            <figure style="--ar:1.5"><a href="photos/08.jpg"><img src="photos/08.jpg" alt="Elk with velvet antlers on a coastal hillside" width="1400" height="933" loading="lazy"></a></figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ Places ============ -->
+      <div class="album" id="album-places" role="tabpanel" aria-label="Places" hidden>
+        <div class="gallery">
+          <div class="row">
+            <figure style="--ar:1.501"><a href="photos/places-01.jpg"><img src="photos/places-01.jpg" alt="Granite cliffs glowing orange at sunset in a mountain valley" width="1400" height="933" loading="lazy"></a></figure>
+          </div>
+          <div class="row">
+            <figure style="--ar:0.714"><a href="photos/places-02.jpg"><img src="photos/places-02.jpg" alt="Granite peaks and clouds reflected in a still river among boulders" width="1000" height="1400" loading="lazy"></a></figure>
+            <figure style="--ar:1.4"><a href="photos/places-05.jpg"><img src="photos/places-05.jpg" alt="Forested bay with a small island on a calm lake at dusk" width="1400" height="1000" loading="lazy"></a></figure>
+          </div>
+          <div class="row">
+            <figure style="--ar:1.333"><a href="photos/places-07.jpg"><img src="photos/places-07.jpg" alt="Narrow alley hung with glowing orange lanterns and blossom" width="1400" height="1050" loading="lazy"></a></figure>
+            <figure style="--ar:0.666"><a href="photos/places-03.jpg"><img src="photos/places-03.jpg" alt="Road running straight through a forest of towering redwoods" width="933" height="1400" loading="lazy"></a></figure>
+          </div>
+          <div class="row">
+            <figure style="--ar:0.666"><a href="photos/places-04.jpg"><img src="photos/places-04.jpg" alt="Five-storey wooden pagoda against a pale evening sky" width="933" height="1400" loading="lazy"></a></figure>
+            <figure style="--ar:1.501"><a href="photos/places-09.jpg"><img src="photos/places-09.jpg" alt="Old stone tower at the end of a narrow street of tall buildings" width="1400" height="933" loading="lazy"></a></figure>
+          </div>
+          <div class="row">
+            <figure style="--ar:1.4"><a href="photos/places-11.jpg"><img src="photos/places-11.jpg" alt="Silhouetted statue on a bridge with a lit castle behind at blue hour" width="1400" height="1000" loading="lazy"></a></figure>
+            <figure style="--ar:1.501"><a href="photos/places-12.jpg"><img src="photos/places-12.jpg" alt="Lighthouse on a rocky island at sunset with waves breaking" width="1400" height="933" loading="lazy"></a></figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ People ============ -->
+      <div class="album" id="album-people" role="tabpanel" aria-label="People" hidden>
+        <div class="gallery">
+          <div class="row">
+            <figure style="--ar:1.501"><a href="photos/people-01.jpg"><img src="photos/people-01.jpg" alt="Blurred figure walking past a lamplit wall at dusk" width="1400" height="933" loading="lazy"></a></figure>
+          </div>
+          <div class="row">
+            <figure style="--ar:1"><a href="photos/people-02.jpg"><img src="photos/people-02.jpg" alt="Woman with a clear umbrella walking down a wet, lantern-lit alley" width="1400" height="1400" loading="lazy"></a></figure>
+            <figure style="--ar:0.8"><a href="photos/people-03.jpg"><img src="photos/people-03.jpg" alt="Two silhouetted figures under a vast concrete ceiling" width="1120" height="1400" loading="lazy"></a></figure>
+          </div>
+          <div class="row">
+            <figure style="--ar:0.666"><a href="photos/people-04.jpg"><img src="photos/people-04.jpg" alt="Looking down a spiral staircase to a figure at the bottom" width="933" height="1400" loading="lazy"></a></figure>
+            <figure style="--ar:0.8"><a href="photos/people-05.jpg"><img src="photos/people-05.jpg" alt="Man browsing clothes outside a green wooden shop on a cobbled lane" width="1120" height="1400" loading="lazy"></a></figure>
+            <figure style="--ar:0.666"><a href="photos/people-06.jpg"><img src="photos/people-06.jpg" alt="Man walking past brick railway arches" width="933" height="1400" loading="lazy"></a></figure>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+</div>
+
+<!-- Full-screen photo viewer (opens when a photo is clicked) -->
+<div class="lb" id="lb" hidden>
+  <button class="lb-close" type="button" aria-label="Close">×</button>
+  <button class="lb-prev" type="button" aria-label="Previous photo">‹</button>
+  <figure class="lb-fig"><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-next" type="button" aria-label="Next photo">›</button>
+</div>
+
+<script>
+{
+  /* ---------- Album buttons ---------- */
+  const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
+  const albums = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
+
+  // show the "coming soon" line only for albums with no photos
+  albums.forEach(a => {
+    const empty = a.querySelector('.empty');
+    if (empty) empty.hidden = a.querySelectorAll('.gallery figure').length > 0;
+  });
+
+  // the address uses the short name (photos.html#places); album ids carry an "album-" prefix
+  // so that opening a direct link doesn't make the browser jump past the page header
+  const select = (name, updateUrl) => {
+    let id = 'album-' + name.replace(/^album-/, '');
+    if (!albums.some(a => a.id === id)) id = albums[0].id;
+    tabs.forEach(t => {
+      const on = t.getAttribute('aria-controls') === id;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+    });
+    albums.forEach(a => { a.hidden = a.id !== id; });
+    if (updateUrl) history.replaceState(null, '', '#' + id.replace(/^album-/, ''));
+  };
+  tabs.forEach((t, n) => {
+    t.addEventListener('click', () => select(t.getAttribute('aria-controls'), true));
+    t.addEventListener('keydown', e => {
+      const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!step) return;
+      const next = tabs[(n + step + tabs.length) % tabs.length];
+      next.focus(); select(next.getAttribute('aria-controls'), true);
+    });
+  });
+  select(location.hash.slice(1), false);
+  window.addEventListener('hashchange', () => select(location.hash.slice(1), false));
+
+  /* ---------- Full-screen viewer (moves within the open album) ---------- */
+  const lb = document.getElementById('lb');
+  const img = lb.querySelector('img');
+  const cap = lb.querySelector('figcaption');
+  let links = [], i = 0;
+  const show = n => {
+    i = (n + links.length) % links.length;
+    const a = links[i], fc = a.parentElement.querySelector('figcaption');
+    img.src = a.getAttribute('href');
+    img.alt = a.querySelector('img').alt;
+    cap.textContent = fc ? fc.textContent : '';
+  };
+  const close = () => { lb.hidden = true; document.body.style.overflow = ''; if (links[i]) links[i].focus(); };
+  document.querySelectorAll('.gallery a').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    links = [...a.closest('.album').querySelectorAll('.gallery a')];
+    show(links.indexOf(a));
+    lb.hidden = false; document.body.style.overflow = 'hidden';
+    lb.querySelector('.lb-close').focus();
+  }));
+  lb.querySelector('.lb-close').addEventListener('click', close);
+  lb.querySelector('.lb-prev').addEventListener('click', e => { e.stopPropagation(); show(i - 1); });
+  lb.querySelector('.lb-next').addEventListener('click', e => { e.stopPropagation(); show(i + 1); });
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', e => {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(i - 1);
+    if (e.key === 'ArrowRight') show(i + 1);
+  });
+}
+</script>
+
+</body>
+</html>
